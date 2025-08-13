@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 gemspec
 
-gem 'activerecord', '~> 5.2'
+gem 'activerecord', '~> 7.1'
 gem "activesupport", ">= 5.2.4.3"
 
 group :development do
